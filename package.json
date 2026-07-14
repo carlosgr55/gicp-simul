@@ -1,0 +1,18 @@
+{
+  "name": "gicp-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GICP - Gestion Integral de Contenedores en Planta (simulacion)",
+  "scripts": {
+    "server": "node server/index.js",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently -n server,client -c yellow,cyan \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

@@ -1,0 +1,6 @@
+[
+  { "lineId": "CM48", "lineName": "Linea CM48", "contenedores": ["C45", "C46", "D08", "K12"] },
+  { "lineId": "CM49", "lineName": "Linea CM49", "contenedores": ["C45", "D08", "D09", "K13"] },
+  { "lineId": "CM50", "lineName": "Linea CM50", "contenedores": ["C46", "D09", "K12", "K13"] },
+  { "lineId": "CM51", "lineName": "Linea CM51", "contenedores": ["C45", "C46", "K12", "K13"] }
+]

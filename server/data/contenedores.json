@@ -1,0 +1,8 @@
+[
+  { "id": "C45", "name": "Contenedor C45", "tipo": "retornable", "imagen": "retornable" },
+  { "id": "C46", "name": "Contenedor C46", "tipo": "retornable", "imagen": "retornable" },
+  { "id": "D08", "name": "Contenedor D08", "tipo": "no retornable", "imagen": "no-retornable" },
+  { "id": "D09", "name": "Contenedor D09", "tipo": "no retornable", "imagen": "no-retornable" },
+  { "id": "K12", "name": "Contenedor K12", "tipo": "carton", "imagen": "carton" },
+  { "id": "K13", "name": "Contenedor K13", "tipo": "carton", "imagen": "carton" }
+]

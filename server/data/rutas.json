@@ -1,0 +1,6 @@
+[
+  { "routeId": "R1", "routeName": "Ruta 1", "shiftId": 1, "lineasAsociadas": ["CM48", "CM49"] },
+  { "routeId": "R2", "routeName": "Ruta 2", "shiftId": 1, "lineasAsociadas": ["CM50", "CM51"] },
+  { "routeId": "R1", "routeName": "Ruta 1", "shiftId": 2, "lineasAsociadas": ["CM48", "CM50"] },
+  { "routeId": "R2", "routeName": "Ruta 2", "shiftId": 2, "lineasAsociadas": ["CM49", "CM51"] }
+]

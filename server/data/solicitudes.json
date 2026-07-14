@@ -1,0 +1,19 @@
+[
+  {
+    "id": 100,
+    "contenedorId": "C46",
+    "linea": "CM49",
+    "ruta": "R1",
+    "estado": "CLOSED",
+    "solicitadoPor": "CM49",
+    "fechaCreacion": "2026-07-12T06:10:00.000Z",
+    "historial": [
+      { "estado": "REQUESTED", "fecha": "2026-07-12T06:10:00.000Z", "por": "CM49" },
+      { "estado": "READY", "fecha": "2026-07-12T06:14:00.000Z", "por": "almacen" },
+      { "estado": "PICKUP", "fecha": "2026-07-12T06:20:00.000Z", "por": "ruta1" },
+      { "estado": "LINE_DELIVERED", "fecha": "2026-07-12T06:31:00.000Z", "por": "ruta1" },
+      { "estado": "FULL_RECEIVED", "fecha": "2026-07-12T06:52:00.000Z", "por": "ruta1" },
+      { "estado": "CLOSED", "fecha": "2026-07-12T07:00:00.000Z", "por": "almacen" }
+    ]
+  }
+]

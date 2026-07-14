@@ -1,0 +1,9 @@
+[
+  { "userId": 1, "username": "CM48", "password": "1234", "rol": "LINEA", "asignacion": "CM48" },
+  { "userId": 2, "username": "CM49", "password": "1234", "rol": "LINEA", "asignacion": "CM49" },
+  { "userId": 3, "username": "CM50", "password": "1234", "rol": "LINEA", "asignacion": "CM50" },
+  { "userId": 4, "username": "CM51", "password": "1234", "rol": "LINEA", "asignacion": "CM51" },
+  { "userId": 5, "username": "almacen", "password": "1234", "rol": "ALMACEN", "asignacion": "ALMACEN" },
+  { "userId": 6, "username": "ruta1", "password": "1234", "rol": "RUTA", "asignacion": "R1" },
+  { "userId": 7, "username": "ruta2", "password": "1234", "rol": "RUTA", "asignacion": "R2" }
+]
